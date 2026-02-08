@@ -1,0 +1,684 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== NAVIGATION BAR ===== */
+#navigation {
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    padding: 13px;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 24px;
+}
+
+#navigation > ul {
+    display: flex;
+}
+
+#navigation > ul > li {
+    position: relative;
+    list-style: none;
+    margin: 0 10px;
+}
+
+#navigation > ul > li > a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 18px 20px;
+    border-right: 3px solid white;
+}
+
+/* remove the first line border on left */
+#navigation > ul > li:first-child > a {
+    border-left: 3px solid white;
+}
+
+/* hover base color */
+#navigation > ul > li:hover {
+    background-color: black;
+}
+
+/* ===== DROPDOWN MENU ===== */
+#navigation ul li .dropdown {
+    position: absolute;
+    top: 100%;  /* dropdown below the parent */
+    left: 0;
+    background: blue;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    min-width: 140px;
+    z-index: 10;
+    transform: scaley(0);
+    transform-origin: (0)
+}
+
+#navigation ul li:hover > .dropdown {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+    transform: scaley(1);
+    transform-origin: (1)
+    
+}
+
+/* dropdown items */
+#navigation ul li .dropdown li {
+    list-style: none;
+    text-align: center;
+    color: white;
+}
+
+#navigation ul li .dropdown li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: white;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+#navigation ul li .dropdown li a:hover {
+    background: #0047b3;
+}
+
+#navgation ul li .dropdownli{
+    list-style: none;
+    text-align: center;
+}
+main section:first-child {
+    height: 100vh;
+}
+main section {
+    width: 100%;
+    position: relative;
+}
+
+.fiu{
+    text-align: center;
+    padding: 200px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.236)  ), url('web\ header.jpg');
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.fiu > h2{
+    background-color: rgba(9, 9, 73, 0.348);
+    width: 300px;
+    margin: auto;
+    color: white;
+    border-radius: 10px;
+    font-size: 30px;
+}
+.fiu > button{
+    font-size: 20px;
+    margin-top: 10px;
+    padding: 10px 10px;
+    border-radius: 30px 10px 30px 10px;
+    border: 5px solid hotpink;
+    cursor: pointer;
+}
+.fiu > button:hover{
+    background-color: rgba(137, 43, 226, 0.145);
+}
+
+.social > a > i {
+    color: #0047b3;
+    padding: 5px;
+    border: 3px solid white;
+    font-size: 20px;
+    background-color: salmon;
+    line-height: 1.3;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    transition: 0.5s;
+}
+.social > a{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    gap: 20px;
+}
+.social > a> i:hover{
+    background-color: rgba(152, 251, 152, 0.019);
+    border-color: green;
+    transform: rotate(360deg);
+}
+
+.sss{
+    padding: 40px;
+    width: 1000px;
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+}
+.learn > h3{
+    padding: 15px 0
+}
+
+.sss > div {
+    border: 2px solid black;  /* now each box has a border */
+    padding: 20px;
+    width: 30%;              /* each card takes 30% of parent */
+    text-align: center;
+    box-sizing: border-box;  /* important so border doesn't overflow */
+    border-radius: 8px;      /* optional rounded border */
+    transition: 0.5s;
+}
+.sss > div > i{
+    font-size: 30px;
+}
+.sss > div:hover{
+    box-shadow: 10px 10px 30px gray;
+    
+}
+.smart > h2{
+    padding: 50px;
+    font-size: 30px;
+    text-align: center;
+    position: relative;
+}
+.smart > h2::after {
+    content: '';
+    top: 90px;
+    left: 723px;
+    width: 66px;
+    background-color: brown;
+    height: 4px;
+    position: absolute;
+}
+.imgg > img{
+    width: 100%;
+    max-width: 300px; /* adjust image size */
+    height: auto;
+    border-radius: 8px;
+}
+.smart-area{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+.new {
+    text-align: left;
+    width: 60%;       /* text takes 60% of row */
+    margin-top: 0;
+}
+
+.new > h4 {
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: brown;
+    margin-bottom: 10px;
+}
+
+
+.new > h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.new > p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #222;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+.new > button > a{
+    margin-left: 0;
+    padding: 10px 10px;
+    border: 2px solid brown;
+    border-radius: 6px;
+    background-color: brown;
+    color: white;
+    display:block;
+    text-decoration: none;
+    text-align: left;
+    flex-direction: column;
+}
+.another{
+    text-align: center;
+}
+.another > h2{
+    font-size: 40px;
+    padding-bottom: 20px;
+}
+.each{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap: 25px;
+}
+.ri{
+    padding-top: 20px;
+    padding-bottom: 40px;
+    width: 1000px;
+    margin: auto;
+}
+.eachs{
+    background-color: rgba(0, 255, 255, 0.558);
+    text-align: center;padding: 30px 0;
+
+}
+.eachs > i{
+    font-size: 30px;
+    color: brown;
+}
+.eachs > h3{
+    margin: 10px 0;
+}
+.three{
+    background-color: rgba(215, 209, 209, 0.544);
+}
+.each > div:hover{
+    background-color: aquamarine;
+    box-shadow: rgba(215, 209, 209, 0.544);
+}
+.parent{
+    display: flex;
+    justify-content: space-between;
+    max-width: 100%;
+}
+.pppp{
+    font-size: 30px;
+    padding-bottom: 50px;
+    text-align: center;
+}
+.pop > p{
+    text-align: justify;
+    text-align: center;
+    width: 250px;
+    padding-left: 35px;
+    
+    
+}
+.top{
+    width: 1000px;
+    margin: auto;
+    padding-top: 30px;
+}
+.lll{
+    background-color: rgba(233, 233, 229, 0.642);
+    padding-bottom: 100px;
+}
+.pop > h3{
+    margin: 10px;
+    font-size: 25px;
+    
+}
+.mon{
+    border-top: 1.5px dashed gray;
+    border-bottom: 1.5px dashed gray;
+    padding: 10px;
+    margin: 20px;
+    
+}
+.mon > .prp{
+    font-size: 25px;
+}
+.mon > .mons{
+    color: gray;
+}
+.pop > button{
+    background-color: brown;
+    color: white;
+    width: 140px;
+    border: 2.5px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+   
+}
+.pop > button:hover{
+    background-color: rgba(135, 131, 131, 0.063);
+    color: black;
+}
+.pop > a{
+    
+    margin: 10px;
+    text-decoration: none;
+    display: inline-block;
+    
+
+}
+.pics img{
+    width: 100%;
+    height: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+.pop {
+    box-shadow: 5px 5px 10px gray;
+    width: 300px;
+    text-align: center;
+    
+}
+.tgt{
+    width: 1600px;
+    margin: auto;
+    background-color: bisque;
+}
+
+.testt{
+    text-align: center;
+    padding: 70px;
+}
+.testt > h2{
+    font-size: 45px;
+}
+.testt > h4{
+    color: gray;
+    letter-spacing: 0.5em;
+}
+.tst{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 50px;
+    padding-bottom: 100px;
+    padding-left: 300px;
+    padding-right: 300px;
+    align-items: center;
+}
+.bbx{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    
+}
+.tstimg{
+    width: 200px;
+    border-radius: 50%;
+    margin-right: 20px;
+    padding: 10px;
+}
+.tstimg > img{
+    width: 100%;
+    border-radius: 50%;
+    border: 2px solid red;
+}
+.tyu{
+    text-align: justify;
+    padding: 10px;
+}
+.tyu > .plm{
+    font-size: 22px;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+.colj{
+    color: orange;
+    padding-top: 10px;
+}
+.tyu > .pkj{
+    color: rgba(118, 114, 114, 0.808);
+}
+.gtr{
+    display: flex;
+    width: 1000px;
+    margin: auto;
+    justify-content: space-between;
+    color: white;
+}
+.llk{
+    background-image:url(parallax.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 80px 0;
+}
+.igh > i{
+    font-size: 30px;
+}
+.igh > h2{
+    padding: 30px;
+}
+.iu{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap: 27px;
+}
+.dr{
+    width: 1000px;
+    margin: auto;
+}
+.ph > img{
+    max-width: 100%;
+    height: 250px;
+}
+.ph{
+    position: relative;
+    overflow: hidden;
+}
+.kis {
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: white;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 0.5s;
+    font-size: 22px;
+    
+}
+.kis i{
+    padding-bottom: 20px;
+    
+}
+.xd{
+    padding-top: 100px;
+    text-align: center;
+}
+.xd > h2{
+    font-size: 35px;
+}
+.xd > h4{
+    color: gray;
+    letter-spacing: 0.3em;
+    padding: 30px 0;
+}
+.ph:hover .kis{
+    
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.462);
+    transform: scale(1);
+}
+.ph:hover img{
+    transform: scale(1.5);
+}
+img{
+    transition: 0.5s;
+}
+.lst > h3{
+    font-size: 22px;
+    padding: 10px 0;
+}
+.lst > p{
+    color: gray;
+    padding-bottom: 30px;
+}
+.frm{
+    width: 1000px;
+    margin: auto;
+    padding-bottom: 100px;
+}
+.frrm{
+    background-color: rgba(220, 213, 213, 0.742);
+    display: flex;
+}
+.ftr{
+    display: flex;
+    
+}
+.drtt{
+    width: 600px;
+}
+.ftr > div > input{
+    width: 200px;
+    height: 30px;
+    margin: 0 20px;
+    border: none;
+}
+.ftr > div >h4{
+    margin: 10px 20px;
+    text-align: left;
+}
+.jjj{
+    width: 500px;
+    height: 30px;
+    margin: 0px 20px;
+    border: none;
+    display: block;
+}
+.drtt > h4{
+    padding-top: 15px;
+    text-align: left;
+    margin: 10px 20px;
+}
+.kkk{
+    display: block;
+    width: 500px;
+    height: 100px;
+    border: none;
+    margin: 0 20px;
+    margin-bottom: 20px;
+}
+.loi{
+    background-color: rgba(15, 15, 148, 0.863);
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+    align-items: left;
+    display: block;
+    margin: 0 20px;
+}
+.cft {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1000px;
+    margin: auto;
+}
+
+.nk {
+    
+    align-items: center;  /* Important */
+    gap: 12px;            /* icon vs text فاصله */
+}
+
+.nk i {
+    background: #07429ac5;
+    color: white;
+    font-size: 22px;      /* icon size */
+    width: 55px;          /* circle size */
+    height: 55px;         /* circle size */
+    display: flex;
+    justify-content: center;
+    align-items: center;  /* Center inside circle */
+    border-radius: 50%;
+    margin: auto
+    
+}
+
+.nk p{
+    padding: 10px;
+}
+.nk span{
+    font-weight: bold;
+}
+.lion{
+    width: 1000px;
+    margin: auto;
+    
+}
+footer{
+    background-color: rgba(7, 7, 87, 0.629);
+    padding-top: 20px;
+    margin-top: 100px;
+}
+.vvvv{
+    display: flex;
+    justify-content: space-between;
+}
+.vv{
+    width: 200px;
+    overflow: hidden;
+}
+.vv > h3{
+    color: white;
+    padding: 10px 0;
+}
+.vv > p{
+    padding: 10px 0;
+    color: rgba(157, 152, 152, 0.832);
+}
+.df{
+    display: flex;
+    
+}
+.df > p{
+    color: rgba(157, 152, 152, 0.832);
+}
+.df i{
+    padding: 5px 2px;
+    color: white;
+   
+}
+.vv > a{
+    text-decoration: none;
+    color: rgba(241, 49, 49, 0.682);
+}
+.ttto ul{
+    display: flex;
+    justify-content: space-between;
+}
+.ttto ul a{
+    padding: 20px o;
+    color: rgba(157, 152, 152, 0.832);
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+.ttto ul li{
+    list-style-type: none;
+    margin: 20px;
+}
+.ttto p{
+    text-align: center;
+    color: rgba(157, 152, 152, 0.832);
+    padding-bottom: 20px;
+}
+.ttto > p> span{
+    color: rgb(9, 49, 207);
+    font-weight: bold;
+}
+hr{
+    margin-top: 20px;
+}
